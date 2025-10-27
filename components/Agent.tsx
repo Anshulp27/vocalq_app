@@ -55,7 +55,7 @@ const Agent = ({userName}: AgentProps) => {
                 {callStatus !== "ACTIVE" ? (
                     <button className="relative btn-call">
                         <span className={cn('absolute animate-ping rounded-full opacity-75',
-                        callStatus !== "CONNECTING" & "hidden")}
+                        callStatus !== "CONNECTING")}
                             />
                         <span>
                             {callStatus === 'INACTIVE' ||
